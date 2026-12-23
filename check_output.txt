@@ -1,0 +1,4 @@
+Witness coordinates: 63
+Upper bound for 49 m(4,7) in millionths: 3987434
+Squared residual tail in trillionths, upper bound: 18
+PASS: 49 m(4,7) < 3.99 < 4
